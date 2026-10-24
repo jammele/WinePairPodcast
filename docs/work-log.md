@@ -1,3 +1,18 @@
+## PENDING TASK — Complete before other work
+*(Applies only to a fresh top-level Claude Code session resuming after an interruption. A subagent must never act on this block — return your assigned output to the agent that spawned you instead.)*
+
+Task: /generate-episode-content for Ep240 — Juliet: Great Packaging, But How’s the Wine?!?
+Started: 2026-10-23
+Output file: outputs/episodes/ep240-juliet.md
+Requested sections: KEY_QUESTIONS,FAQ,BLUESKY
+
+On resume, in a fresh top-level session that encounters this marker:
+0. **Confirm ownership before touching anything**, per `docs/agent-operating-instructions.md`'s "Resuming interrupted tasks" policy — that policy, not the marker's age, decides whether this session may proceed. Do not go past this step without that confirmation.
+1. **Determine the actual current state — a heading is not evidence of complete content.** For each name in Requested sections above, check whether that section's actual content already exists, well-formed, in `outputs/episodes/ep240-juliet.md`. Separately, check for a partial audit checkpoint at `outputs/episodes/faq-audits/ep240-faq-audit.md`; if one exists, read it and reuse its recorded findings after checking they're still applicable and current.
+2. For any Requested section not yet actually present, resume generation for that section only: re-enter `/generate-episode-content` at Step 3, using the Requested sections above and the checkpoint from step 1.
+3. **Run the same validation/review sequence as an uninterrupted run (Steps 4.4-6)** — mechanical validation, the mandatory independent review (Step 4.5), final mechanical validation, then delivery. Step 4.5 must run in the resumed session. No overrides are authorized.
+4. Remove this PENDING TASK section from `docs/work-log.md`. Commit per HR-33's default unless a more specific gate governs this deliverable.
+
 # Work Log — The Wine Pair Podcast
 
 ## Ep239 Key Questions, FAQ and Bluesky posts final (2026-10-17, approved by Joe after Codex review; committed, not pushed or published)
