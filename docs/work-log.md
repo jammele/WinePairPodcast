@@ -1,19 +1,11 @@
-## PENDING TASK — Complete before other work
-*(Applies only to a fresh top-level Claude Code session resuming after an interruption. A subagent must never act on this block — return your assigned output to the agent that spawned you instead.)*
-
-Task: /generate-episode-content for Ep240 — Juliet: Great Packaging, But How’s the Wine?!?
-Started: 2026-10-23
-Output file: outputs/episodes/ep240-juliet.md
-Requested sections: KEY_QUESTIONS,FAQ,BLUESKY
-
-On resume, in a fresh top-level session that encounters this marker:
-0. **Confirm ownership before touching anything**, per `docs/agent-operating-instructions.md`'s "Resuming interrupted tasks" policy — that policy, not the marker's age, decides whether this session may proceed. Do not go past this step without that confirmation.
-1. **Determine the actual current state — a heading is not evidence of complete content.** For each name in Requested sections above, check whether that section's actual content already exists, well-formed, in `outputs/episodes/ep240-juliet.md`. Separately, check for a partial audit checkpoint at `outputs/episodes/faq-audits/ep240-faq-audit.md`; if one exists, read it and reuse its recorded findings after checking they're still applicable and current.
-2. For any Requested section not yet actually present, resume generation for that section only: re-enter `/generate-episode-content` at Step 3, using the Requested sections above and the checkpoint from step 1.
-3. **Run the same validation/review sequence as an uninterrupted run (Steps 4.4-6)** — mechanical validation, the mandatory independent review (Step 4.5), final mechanical validation, then delivery. Step 4.5 must run in the resumed session. No overrides are authorized.
-4. Remove this PENDING TASK section from `docs/work-log.md`. Commit per HR-33's default unless a more specific gate governs this deliverable.
-
 # Work Log — The Wine Pair Podcast
+
+## Ep240 Key Questions, FAQ and Bluesky posts generated (2026-10-23, awaiting Joe's review; content not committed, nothing published)
+
+Title (confirmed by Joe this session, not yet recorded in `data/episode-titles.md`): "Juliet: Great Packaging, But How’s the Wine?!?". Script doc ID `1sXQ4oR8xe9D16GdhDrP2wnKqpj7YyzUNxks3t5Bl5cU`; transcript `Downloads/transcript-juliet-great-packaging-but-how-s-the-wine--0.0.1.txt`. Cover art was made by Joe in ChatGPT outside the repo workflow (photoreal, no characters); scene/session-report records not updated.
+
+Ran `/generate-episode-content` for KEY_QUESTIONS, FAQ and BLUESKY. Saved to `outputs/episodes/ep240-juliet.md`; audit at `outputs/episodes/faq-audits/ep240-faq-audit.md`. Six Key Questions/FAQ pairs: is Juliet worth buying; who makes Juliet; Pinot Noir taste; is premium boxed wine good now; Sauvignon Blanc taste; how long boxed wine lasts after opening. Six Bluesky posts: two podcast-link posts (homepage) and four factual posts (Wine Spectator $28+ box growth; Globe and Mail bag-in-box four to six weeks; Ocado 2025 UK Gen Z survey; Wine Insiders 3L = four bottles). Step 4.5 independent review failed Q4's opener ("Some of it is" overclaimed quality, now "It can be") and Q2's founder/winery wording (now "marketing backgrounds" and "made at"); re-review passed. Mechanical validation passes. Open items for Joe: Q5 has the weakest discovery case (drop candidate; C11 "Where can I buy Juliet wine?" is the alternative); Q6's four-to-six-week figure conflicts with sources giving a ~3-week quality window and Juliet's own four weeks; the plastic-bag-and-taste question was held because sources contradict the on-air "neutral" answer. Episode claims left unpublished for lack of sources: overall US wine sales down 3.5% in 2024, the US 40%/23% Gen Z vs Boomer survey, "80-85% buy by the label," 2021 founding (Retail Brew says 2022 launch), Total Wine, current 30% DTC, the additives/added-sugar claims. PENDING TASK marker (`0727fef`) removed.
+
 
 ## Ep239 Key Questions, FAQ and Bluesky posts final (2026-10-17, approved by Joe after Codex review; committed, not pushed or published)
 
