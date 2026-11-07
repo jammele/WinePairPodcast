@@ -45,6 +45,8 @@ All dated entries below are preserved unchanged as the historical record of the 
 
 **Ep237 (2026-10-03): A Joe-written subtitle on the WTF series was kept over the bare format.** Unlike Ep226 (where Joe picked bare `WTF is Verdejo?` over a subtitled option), Joe wrote and kept "WTF is Sylvaner? Your Oktoberfest Wine?" — the first WTF installment with a subtitle. Series recognition does not always outweigh a subtitle for Joe; when the subtitle comes from his own on-air pitch (here, Sylvaner as an Oktoberfest wine for non-beer drinkers), he keeps it. When Joe arrives with a working title he likes and asks only for genuinely better alternatives, presenting none is a valid outcome — don't pad the set.
 
+**Ep242 (2026-11-07): Second time running Joe wrote a plain "what it is" title over hook-built options.** Joe rejected all four reviewed Crémant de Limoux options (origin-vs-Champagne contrast, appellation survival drama, Thanksgiving question, Vanderpump quip) as "bad" and wrote "Crémant de Limoux: The Crémant from the Birthplace of Sparkling Wine!" It takes the episode's central fact from his show description and states it as an identity, with no contrast, question, or occasion hook. Together with Ep241, lead with at least one option that says plainly what the wine is and where it comes from, using the episode's most distinctive fact, before the contrast and occasion hooks.
+
 **Ep234 (2026-09-06): A rule-compliance fix must be re-checked against Step 0's episode framing, not treated as finished once the flagged rule passes.** Round 1 flagged three presented titles for HR-19 (they used "Bubbly" instead of the "They Make Wine in [Place]?!?" series' locked noun, "Wine"). The fix (swapping "Bubbly" back to "Wine") cleared the rule but silently discarded the episode's actual defining subject: this episode is specifically about *sparkling* wine, not English wine generally, which Step 0 had already correctly identified. As a result, 3 of the 4 presented options lost the episode's real topic as a side effect of a hard-rule fix. Joe rejected the full batch and supplied his own title, "They Make Sparkling Wine in England?!?" — the first installment of this series to insert a style-specifying modifier before "Wine," which no prior installment needed since none of them were about a specific wine style. Going forward: any title revised solely to fix a hard-rule FAIL must be re-checked against Step 0's episode-framing bullets before being treated as clean — passing the flagged rule is not the same as still being accurate to the episode.
 
 **Ep229 (two corrections in one session, both codified as house rules):** First, Claude failed to recognize the episode doc's own name ("Italian Wine Adventure #25: Vermentino!") as an already-confirmed series title and asked Joe to state a title he had already given — root cause was never cross-checking the doc name against the series list in `data/episode-titles.md` before assuming a title was missing. Fixed via HR-70 and an HR-37 amendment folding the check into the episode-announcement flow itself. Second, when generating a subtitle, Claude's first batch researched generic external Vermentino trivia (climate resilience, DNA-twin grapes, terroir) instead of building on "summer sipper" — the episode's own dominant content and the exact angle Joe explicitly told Claude to focus on. Joe rejected the batch as too long (80-93 chars) and disconnected from the episode. Fixed by reordering `/review-titles` so the episode's own stated content is extracted before external research runs, with a blocking gate if a Joe-named angle isn't reflected in any surviving option (see the command file). Joe also caught that the internal 1-10 AI Discovery/Clickability scores were being presented as if they reflected measured CTR data (an unsupported "60% lift" claim), and that AEO discoverability hadn't been considered at all. Fixed via an HR-67 amendment requiring scores to always be labeled as internal heuristics, an explicit AEO line in every recommendation, and a new standing reference file `docs/title-research-reference.md` so this research is read and reused rather than re-derived (or skipped) each session. Pattern to carry forward: when Joe names a specific content angle to build around, treat it as the primary source of hook material, not one input competing with generic external trivia — check the final option set against it explicitly before presenting.
@@ -52,6 +54,43 @@ All dated entries below are preserved unchanged as the historical record of the 
 ---
 
 ## Episode Entries
+### Ep242: Crémant de Limoux (Vanderpump Crémant de Limoux Brut NV + Faire la Fête Crémant de Limoux Brut Rosé NV)
+**Date:** 2026-11-07
+**Series:** none. Joe said up front the title "should not be a WTF." Second Crémant-region episode after Ep238; Joe has not set a shared Crémant pattern.
+**Joe's selection:** Crémant de Limoux: The Crémant from the Birthplace of Sparkling Wine! (Joe's own title, written after calling all four reviewed options "bad." Checked by Claude against the hard rules, not sent through a reviewer round.)
+
+**Step 0 Episode Framing:**
+- Limoux as the birthplace of sparkling wine: Saint-Hilaire monks, 1531, Mauzac, cork, ceramic flasks, "Devil's Wine," the debunked Dom Pérignon myth, Jefferson's Blanquette. Then Crémant de Limoux as a new wine (AOC 1990), born of the 1989 Crémant-vs-Blanquette split, when only one appellation was expected to survive past 1994 and both did.
+- The cold open and show description lead with Thanksgiving; each wine gets a "Thanksgiving worthy?" segment. Joe worried pre-tasting that both were "brand wines" (he joked on air that Vanderpump "doesn't sound terribly French").
+- Session instruction: not a WTF title. Ratings (not to be revealed): Vanderpump Joe 7 / Carmela 7; Faire la Fête Joe 7 / Carmela 6. Verdict: "liked it, maybe not loved it."
+
+**Step 0.5 Web Research Findings:**
+- Reviews (VinePair, Decanter, Natalie MacLean) are tasting notes with value framing.
+- Podcasts use plain place titles (Court of Wine "Limoux," Glass In Session "Sparkling Wines of Limoux") or Champagne-vs-Crémant framing. France Today uses "France's First Sparkling Wine Region." YouTube search returned no YouTube pages.
+- Gap: no competitor uses the Crémant/Blanquette survival story or Thanksgiving. Phrasing/format only; not performance evidence. No prior Limoux session report; `docs/title-research-reference.md` used as-is for AEO.
+
+**Episode Hook:** Sparkling wine started in Limoux, not Champagne, yet Crémant de Limoux dates only from 1990 and nearly displaced Blanquette; two ~$25 bottles tested as Thanksgiving sparkling wines.
+
+**Round 1 (5 titles; Clickability is an unverified internal annotation):**
+- `Crémant de Limoux: Your Thanksgiving Sparkling Wine?` — PASS, 6. Copies Ep237's "Your [Occasion] Wine?" shape; generic.
+- `Crémant de Limoux: Sparkling Wine Started Here, Not Champagne!` — PASS, 8. "Here" pointed to the 1990 wine, not the place. Revised.
+- `Crémant de Limoux: Only One Was Supposed to Survive!` — PASS, 5. No referent for "one." Revised.
+- `Crémant de Limoux From Vanderpump?!? That Doesn't Sound French!` — PASS, 7. One-bottle scope; brand promotion.
+- `Sparkling Wine at Thanksgiving? Try Crémant de Limoux!` — **FAIL HR-17** (no region in the first 30 characters); also leaned toward the verdict. Dropped.
+
+**Round 2 (fresh reviewer, plus a recheck of two revisions):**
+- `Crémant de Limoux! Sparkling Wine Started in Limoux, Not Champagne!` — PASS, 7. Second Crémant title in a row against Champagne (Ep238), echoes Ep213.
+- `Crémant de Limoux and Blanquette: Only One Was Supposed to Survive!` — PASS, 6 (the "vs." version FAILED: implied a Blanquette tasting that didn't happen).
+- `Crémant de Limoux: Is It Thanksgiving Table Worthy?` — PASS, 5. Generic; Ep237 occasion-question shape.
+- `Crémant de Limoux From Vanderpump?!? That Doesn't Sound French!` — PASS, 6. Repeats Ep240's brand-skepticism angle and "?!?" ending.
+- `Crémant de Limoux: Thanksgiving Bubbles From Sparkling Wine's Birthplace` — PASS, 5. Flat, invented phrasing. Dropped.
+
+**Final title:** 69 characters; HR-15 (Crémant de Limoux), HR-16, HR-17 (name at char 1), HR-18, HR-39 (history, no verdict), HR-66 all clear. Session constraint (no WTF) PASS. "Birthplace" refers to Limoux the place, matching Joe's description. Same "[Wine]: [statement exclamation]" shape as Ep238; avoids Ep238's Champagne comparison.
+
+**AEO Discoverability:** All candidates carried "Crémant de Limoux" in the first 30 characters; no evidence-based differentiation per `docs/title-research-reference.md`.
+
+---
+
 ### Ep238: Crémant de Loire (Gratien & Meyer Crémant de Loire Brut NV, Langlois Crémant de Loire Brut Rosé NV)
 **Date:** 2026-10-10
 **Series:** none (Ep54 "Holiday Sparkling Wines #1: Crémant!" is a different series). On air Joe plans more Crémant regions over the coming months (Limoux and Bourgogne already listed); asked whether to set a shared "Crémant de [Region]: [subtitle]" pattern, Joe declined to decide on one.
