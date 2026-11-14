@@ -54,6 +54,44 @@ All dated entries below are preserved unchanged as the historical record of the 
 ---
 
 ## Episode Entries
+### Ep243: Mondeuse (2020 Bernard et Christophe Richel Laradoxe Savoie Mondeuse + 2023 Domaine Jean Vullien & Fils Mondeuse)
+**Date:** 2026-11-13
+**Series:** WTF is [Wine]? Joe's working title was the bare `WTF is Mondeuse?` (Drive doc "EPISODE #243: WTF is Mondeuse?", ID `1wIDsXHpoDForki1nPAnmU3zfQTRYQaGNBk-2Jkij4mQ`; transcript `Downloads/transcript-wtf-is-mondeuse--0.0.1.txt`). He asked to keep the WTF series and score the bare title alongside subtitle recommendations.
+**Joe's selection:** WTF is Mondeuse? Syrah's Alpine Cousin! (39 characters; the round 2 reviewer's strongest option; Claude had ranked it second behind the "had a baby" option.)
+
+**Step 0 Episode Framing:**
+- First segment orients listeners through comparisons: Syrah (Northern Rhône; genetic link via Mondeuse Blanche, Syrah's parent; Joe's on-air "kissing cousins"), Gamay, Cabernet Franc, Pinot Noir, Refosco. Cold open: "like Pinot Noir and Gamay had a love child with Syrah." Show description: "what you would get if Cabernet Franc and Syrah had a baby."
+- Thanksgiving runs throughout (recommend-to line: a Thanksgiving red beyond the obvious Pinot Noir and Beaujolais); history (Allobrogica, 1731 Maldoux decree, ~200 ha in the 1970s, UC Davis Refosco mix-up); raclette/fondue pairing discussed but not tasted with.
+- Session instruction: keep the WTF series; score the bare title with subtitle options. Ratings (not to be revealed): Richel Joe 8 / Carmela 6; Vullien Joe 7 / Carmela 7. Verdict: liked both, would chill it, would serve it at Thanksgiving.
+
+**Step 0.5 Web Research Findings:**
+- Reviews (Decanter, Jancis Robinson, Natalie MacLean, SevenFifty) are tasting notes: Savoie red, high acidity, pepper, firm tannins; SevenFifty frames it as a somm favorite.
+- No Mondeuse podcast episodes found; the YouTube search returned no usable results. Little competing title phrasing. Phrasing/format only; not performance evidence. No prior Mondeuse session report; `docs/title-research-reference.md` used as-is for AEO.
+
+**Episode Hook:** An obscure Alpine red most listeners have never heard of, explained through familiar grapes (above all Syrah, its genetic relative), then tasted to see whether it lives up to the comparisons and belongs on the Thanksgiving table.
+
+**Round 1 (5 titles; Clickability is an unverified internal annotation):**
+- `WTF is Mondeuse?` — PASS, 6. Native series format; no orientation for new listeners.
+- `WTF is Mondeuse? The Peppery Red from the French Alps!` — PASS, 6. Copies Ep242's "The X from the Y!" shape. Revised.
+- `WTF is Mondeuse? What If Syrah and Gamay Had a Baby?` — PASS, 7. Misquoted Joe's line (dropped Pinot Noir) and inverts the real lineage (Mondeuse Blanche is Syrah's parent). Revised.
+- `WTF is Mondeuse? Your New Thanksgiving Red?` — PASS, 7. Near-copy of Ep237's "Your Oktoberfest Wine?"; "New" leans toward the verdict. Revised.
+- `WTF is Mondeuse? Syrah's Alpine Cousin!` — PASS, 7. Accurate in direction; from "kissing cousins".
+
+**Round 2 (same reviewer, revised set):**
+- `WTF is Mondeuse?` — PASS, 6.
+- `WTF is Mondeuse? Meet the French Alps' Peppery Red!` — PASS, 6. Now echoes Ep241's "Sicily's Zippy White Wine!"; "Alps'" awkward aloud.
+- `WTF is Mondeuse? What If Cabernet Franc and Syrah Had a Baby?` — PASS, 7. Joe's show-description line nearly verbatim; Syrah half still inverts the lineage (advisory).
+- `WTF is Mondeuse? Bored of Pinot Noir at Thanksgiving?` — PASS, 7. Leans toward the Thanksgiving verdict; "Bored of" is not Joe's wording and needles Pinot drinkers.
+- `WTF is Mondeuse? Syrah's Alpine Cousin!` — PASS, 7. Strongest option per reviewer.
+
+No hard-rule drops in either round. Session constraint (exact `WTF is Mondeuse?` prefix) PASS for all.
+
+**Final title:** 39 characters; HR-15 (Mondeuse), HR-16, HR-17 (series + grape in first 16 characters), HR-18, HR-19 (prefix unchanged; subtitle optional, shape varies), HR-39 (relationship fact, no verdict), HR-66 all clear. "Cousin" is loose (the relationship runs through Mondeuse Blanche, Syrah's parent) but correct in direction.
+
+**AEO Discoverability:** All candidates share "Mondeuse" in the series prefix; no evidence-based differentiation per `docs/title-research-reference.md`.
+
+---
+
 ### Ep242: Crémant de Limoux (Vanderpump Crémant de Limoux Brut NV + Faire la Fête Crémant de Limoux Brut Rosé NV)
 **Date:** 2026-11-07
 **Series:** none. Joe said up front the title "should not be a WTF." Second Crémant-region episode after Ep238; Joe has not set a shared Crémant pattern.
