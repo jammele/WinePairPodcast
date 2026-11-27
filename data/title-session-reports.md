@@ -54,6 +54,43 @@ All dated entries below are preserved unchanged as the historical record of the 
 ---
 
 ## Episode Entries
+### Ep245: Côtes du Rhône
+**Date:** 2026-11-27
+**Series:** none.
+**Joe's selection:** Côtes du Rhône: France's Tuesday Night Red! (option 2; 43 characters). Joe explicitly authorized committing the title and then requested KEY_QUESTIONS, FAQ, BLUESKY.
+**Sources:** Drive script 19Voda0B1nR-QlVlY1QLq5KuAp6PhzacvOI8_s3vSmHI; Downloads/transcript-c-tes-du-rh-ne-0.0.1.txt.
+
+**Step 0: Episode's Own Framing**
+- Everyday French red, introduced as Tuesday night wine; Joe requested at least one everyday-wine-for-the-French option.
+- Broad Côtes du Rhône, grapes and labels, distinguished from Villages and prestigious crus.
+- Two bottles tasted for buying value and food pairings; tasting verdict withheld from titles.
+
+**Step 0.5: Web Research Findings**
+Searches: "Cotes du Rhone" review; "Cotes du Rhone" podcast episode; "Cotes du Rhone" site:youtube.com. Results emphasized reliability/value (Irish Times), regional exploration (The Drinking Hour), and producer tasting/serving questions (YouTube). These establish phrasing/content supply, not title performance. Prior Wine Pair coverage includes Ep177's Costco challenge. Used docs/title-research-reference.md as-is, supplemented by these three topic searches.
+Sources: https://www.irishtimes.com/life-and-style/food-and-drink/drink/cotes-du-rhone-four-wines-from-a-splendidly-reliable-region-1.4363789 ; https://cluboenologique.com/story/the-drinking-hour-podcast-cotes-du-rhone-special-part-one/ ; https://www.youtube.com/watch?v=JtGYag1MGt0
+
+**Episode Hook:** France's everyday red gets an honest tasting to see whether it belongs on your dinner table.
+
+**Subagent Round 1 Summary**
+Scores are unverified internal annotations out of 10, not measured CTR or the ordering rule.
+- Côtes du Rhône: The Everyday Wine the French Drink! | PASS | 51 characters | 8 | Voice Fit: direct cold-open premise; broad identity-statement shape resembles Ep242.
+- Côtes du Rhône: France's Tuesday Night Red! | PASS | 43 characters | 8 | Voice Fit: Carmela's opening phrase, concrete occasion and color; broad identity shape resembles Ep242.
+- Côtes du Rhône: French Wine Without the Fancy Names! | PASS | 52 characters | 7 | Voice Fit: show-description wording; mild irony that the name may sound fancy; broad shape resembles Ep242.
+- Côtes du Rhône: The French Love It. Will You? | PASS | 45 characters | 8 | Voice Fit: description's invitation, statement followed by question; broad similarity to Ep240.
+- Côtes du Rhône for Under $25: What's in the Bottle? | PASS | 51 characters | 6 | Voice Fit: accurate budget, generic question.
+Session constraint: PASS for the set, fulfilled by options 1 and 2; not required of every option.
+**Hard-Rule Drops (Round 1):** none.
+**Corpus Pattern Considered:** Not applicable; no internal performance pattern cited.
+
+**Subagent Round 2 Summary**
+Fresh independent reviewer checked the unchanged set. All five PASS, with the same counts, scores, Voice Fit notes, and advisory warnings as Round 1. Session constraint: PASS for the set. No required revisions. Both reviewers preferred Tuesday Night for its direct on-air voice, an editorial judgment rather than listener-performance evidence.
+**Hard-Rule Drops (Round 2):** none.
+**Research-to-Title Alignment:** Everyday-wine premise and episode language prioritized. Options 1 and 2 reflect Joe's request. History and producer details remained supporting content. Presentation order was Everyday Wine; Tuesday Night; French Love It; Fancy Names; Under $25, ordered by fit with Joe's angle and episode language, not scores.
+**AEO Discoverability:** Same named entity and wine topic; no evidence-based differentiation.
+**Verification:** Selected title passes HR-15/16/17/18/39/66. No series rule applies, no spoiler or insider reference. Patterns Learned unchanged; no genuinely new pattern established.
+
+---
+
 ### Ep243: Mondeuse (2020 Bernard et Christophe Richel Laradoxe Savoie Mondeuse + 2023 Domaine Jean Vullien & Fils Mondeuse)
 **Date:** 2026-11-13
 **Series:** WTF is [Wine]? Joe's working title was the bare `WTF is Mondeuse?` (Drive doc "EPISODE #243: WTF is Mondeuse?", ID `1wIDsXHpoDForki1nPAnmU3zfQTRYQaGNBk-2Jkij4mQ`; transcript `Downloads/transcript-wtf-is-mondeuse--0.0.1.txt`). He asked to keep the WTF series and score the bare title alongside subtitle recommendations.

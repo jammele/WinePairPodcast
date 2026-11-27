@@ -1,9 +1,9 @@
 # Episode Title Archive — The Wine Pair Podcast
 
-**Last updated:** 2026-11-13 (through Ep243, confirmed via `/review-titles`; Ep235 not yet recorded here, see work-log Session 44)
+**Last updated:** 2026-11-27 (through Ep245; existing archive gaps remain documented below)
 **Maintained by:** Claude — add each confirmed title here before committing episode work.
 
-**Latest confirmed title:** Ep243: WTF is Mondeuse? Syrah's Alpine Cousin! (confirmed via `/review-titles`, 2026-11-13 — third subtitled WTF installment; the reviewer's top-ranked option, built from Joe's on-air "kissing cousins" Syrah link and Savoie's French Alps setting. See `data/title-session-reports.md` Ep243 entry.)
+**Latest confirmed title:** Ep245: Côtes du Rhône: France's Tuesday Night Red! (confirmed 2026-11-27; standalone).
 
 **Unresolved archive gap:** Ep220's episode number is not confirmed. `outputs/episodes/ep220-221-meet-the-makers-23-sake.md` (Special Episode! Meet the (Wine) Makers #23: Jun Kono and Leo Lê) is labeled "TBD (220 or 221)" in its own file. Ep221 is already confirmed as a different episode below (They Make Wine in Lebanon...). Do not infer or assign this episode's number; it requires Joe's confirmation.
 
@@ -203,6 +203,7 @@ Ep220 is excluded: its episode number is unresolved (see the archive-gap note ab
 
 | Ep | Title | Format pattern |
 |---|---|---|
+| 245 | Côtes du Rhône: France's Tuesday Night Red! | Wine name + everyday occasion identity exclamation |
 | 243 | WTF is Mondeuse? Syrah's Alpine Cousin! | Series (WTF is [Wine]?) + subtitle possessive exclamation |
 | 242 | Crémant de Limoux: The Crémant from the Birthplace of Sparkling Wine! | [Wine]: [Origin-place statement exclamation] |
 | 238 | Crémant de Loire: Champagne Taste on a Beer Budget! | [Wine]: [Idiom exclamation] |
@@ -460,3 +461,4 @@ Ep237: WTF is Sylvaner? Your Oktoberfest Wine?
 Ep238: Crémant de Loire: Champagne Taste on a Beer Budget!
 Ep242: Crémant de Limoux: The Crémant from the Birthplace of Sparkling Wine!
 Ep243: WTF is Mondeuse? Syrah's Alpine Cousin!
+Ep245: Côtes du Rhône: France's Tuesday Night Red!

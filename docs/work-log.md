@@ -1,5 +1,10 @@
 # Work Log — The Wine Pair Podcast
 
+## Ep245 title confirmed (2026-11-27)
+
+Joe selected "Côtes du Rhône: France's Tuesday Night Red!" (option 2; 43 characters) after two independent reviews and explicitly authorized the title commit. Recorded in data/episode-titles.md and data/title-session-reports.md. Script: 19Voda0B1nR-QlVlY1QLq5KuAp6PhzacvOI8_s3vSmHI; transcript: Downloads/transcript-c-tes-du-rh-ne-0.0.1.txt. Next authorized task: KEY_QUESTIONS, FAQ, BLUESKY only.
+
+
 ## Ep244 Key Questions, FAQ and Bluesky posts final (2026-11-20, approved by Joe after Codex review; committed with Joe's approval, not published)
 
 Ran `/generate-episode-content` for KEY_QUESTIONS, FAQ and BLUESKY. Interview episode, 0 wines reviewed: "Special Episode! Meet the (Wine) Makers #26: Duncan Shouler and Steve Arora of PARAGRAPH Wine" (title settled per Joe; not yet recorded in `data/episode-titles.md`). Script Drive doc "Interview with Duncan Shouler", ID `1t8Z4UAHaeL1LcqfYUKUmLeICZKAstU7CHPo4PaYyHtM` (a 2023 Giesen interview doc has the same name, ID `1Ocg8W2Eg7Ps-DJ1MRWhZyOOfaAg1ViOURH9EMLtTr3A`); transcript `Downloads/transcript-special-episode-meet-the-wine-makers-26-duncan-shouler-and-steve-arora-of-paragraph-wine-0.0.1.txt`. Saved to `outputs/episodes/ep244-paragraph-wine.md`; audit at `outputs/episodes/faq-audits/ep244-faq-audit.md`. Seven Key Questions/FAQ pairs: how NA wine is made; does it taste like regular wine; is it low in calories; only for non-drinkers; serving at a holiday dinner (bookending); why NA red is hard; what PARAGRAPH is. Seven Bluesky posts: two podcast-link (homepage; episode URL not yet published) and five factual (base-wine quality, Decanter; aroma loss and recapture, Wine Folly; red tannin, VinePair; calories come from alcohol and sugar, MyFoodData; NielsenIQ's 92% of buyers of non-alcoholic beer, wine and spirits also buy alcohol).
