@@ -1,3 +1,18 @@
+## PENDING TASK - Complete before other work
+*(Applies only to a fresh top-level session resuming after interruption. A subagent must never act on this block.)*
+
+Task: /generate-episode-content for Ep245 - Côtes du Rhône: France's Tuesday Night Red!
+Started: 2026-11-27
+Output file: outputs/episodes/ep245-cotes-du-rhone.md
+Requested sections: KEY_QUESTIONS,FAQ,BLUESKY
+
+On resume:
+0. Confirm ownership per docs/agent-operating-instructions.md before taking over.
+1. Inspect actual requested section content and outputs/episodes/faq-audits/ep245-faq-audit.md. Reuse verified applicable checkpoints; headings alone do not prove completion.
+2. Resume missing requested sections via .claude/commands/generate-episode-content.md Step 3. No count or length overrides are authorized.
+3. Run Steps 4.4-6: mechanical validation with --sections=KEY_QUESTIONS,FAQ,BLUESKY, independent source-verified Step 4.5 review, resolve defects, final mechanical validation, delivery. Existing content/validation is not proof of independent review.
+4. Remove this marker and commit scoped deliverables under HR-33.
+
 # Work Log — The Wine Pair Podcast
 
 ## Ep245 title confirmed (2026-11-27)
