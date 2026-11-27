@@ -1,19 +1,9 @@
-## PENDING TASK - Complete before other work
-*(Applies only to a fresh top-level session resuming after interruption. A subagent must never act on this block.)*
-
-Task: /generate-episode-content for Ep245 - Côtes du Rhône: France's Tuesday Night Red!
-Started: 2026-11-27
-Output file: outputs/episodes/ep245-cotes-du-rhone.md
-Requested sections: KEY_QUESTIONS,FAQ,BLUESKY
-
-On resume:
-0. Confirm ownership per docs/agent-operating-instructions.md before taking over.
-1. Inspect actual requested section content and outputs/episodes/faq-audits/ep245-faq-audit.md. Reuse verified applicable checkpoints; headings alone do not prove completion.
-2. Resume missing requested sections via .claude/commands/generate-episode-content.md Step 3. No count or length overrides are authorized.
-3. Run Steps 4.4-6: mechanical validation with --sections=KEY_QUESTIONS,FAQ,BLUESKY, independent source-verified Step 4.5 review, resolve defects, final mechanical validation, delivery. Existing content/validation is not proof of independent review.
-4. Remove this marker and commit scoped deliverables under HR-33.
-
 # Work Log — The Wine Pair Podcast
+
+## Ep245 Key Questions, FAQ and Bluesky complete (2026-11-27)
+
+Generated requested KEY_QUESTIONS, FAQ, BLUESKY only for "Côtes du Rhône: France's Tuesday Night Red!" Seven FAQ pairs: identity; Guigal buying; red taste; grapes; chilling; food pairings; Villages distinction. Four Bluesky posts: one episode teaser, three factual posts on light chilling, variable blends/northern Syrah exception, and Villages rules. Saved outputs/episodes/ep245-cotes-du-rhone.md and outputs/episodes/faq-audits/ep245-faq-audit.md. Script 19Voda0B1nR-QlVlY1QLq5KuAp6PhzacvOI8_s3vSmHI; transcript Downloads/transcript-c-tes-du-rh-ne-0.0.1.txt. Independent fresh review opened all corroborating/factual-post sources and passed all applicable HR-73 dimensions without required revisions. Mechanical validation passed. Guigal is the sole exact-bottle question; discovery support is indirect, not measured demand. Omitted blanket no-age advice, universal blending percentages, consumption statistics and producer claims. Official serving range differs from script; public copy uses light-chill advice only. SevenFifty source is partnership content, disclosed in audit. Pairings and chilling were suggested, not experimentally tested. No publishing or social posting performed. Title commit 2369a3a and recovery fd54e8f pushed with Joe's explicit authorization. Recovery marker removed on completion.
+
 
 ## Ep245 title confirmed (2026-11-27)
 
